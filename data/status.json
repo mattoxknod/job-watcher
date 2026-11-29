@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-11-28T18:58:23+00:00",
+  "run_time": "2026-11-29T19:16:25+00:00",
   "first_run_date": "2026-11-17",
-  "days_with_success": 12,
-  "open": 19983,
-  "new_today": 288,
-  "removed_today": 396,
+  "days_with_success": 13,
+  "open": 19726,
+  "new_today": 185,
+  "removed_today": 551,
   "sources": [
     {
       "name": "walmart",
@@ -14,7 +14,7 @@
     {
       "name": "bank_of_america",
       "ok": true,
-      "count": 1973
+      "count": 1974
     },
     {
       "name": "citi",
@@ -29,7 +29,7 @@
     {
       "name": "truist",
       "ok": true,
-      "count": 1302
+      "count": 1301
     },
     {
       "name": "pnc",
@@ -39,22 +39,22 @@
     {
       "name": "northern_trust",
       "ok": true,
-      "count": 655
+      "count": 606
     },
     {
       "name": "vanguard",
       "ok": true,
-      "count": 327
+      "count": 317
     },
     {
       "name": "federal_reserve",
       "ok": true,
-      "count": 137
+      "count": 136
     },
     {
       "name": "tyson_foods",
       "ok": true,
-      "count": 696
+      "count": 694
     },
     {
       "name": "jb_hunt",
@@ -64,7 +64,7 @@
     {
       "name": "coca_cola",
       "ok": true,
-      "count": 155
+      "count": 140
     },
     {
       "name": "acxiom",
@@ -79,7 +79,7 @@
     {
       "name": "university_of_arkansas",
       "ok": true,
-      "count": 799
+      "count": 792
     },
     {
       "name": "simmons_bank",
@@ -89,7 +89,7 @@
     {
       "name": "trane_technologies",
       "ok": true,
-      "count": 1336
+      "count": 1331
     },
     {
       "name": "kimberly_clark",
@@ -109,17 +109,17 @@
     {
       "name": "fedex",
       "ok": true,
-      "count": 49
+      "count": 33
     },
     {
       "name": "state_street",
       "ok": true,
-      "count": 1136
+      "count": 979
     },
     {
       "name": "blackrock",
       "ok": true,
-      "count": 279
+      "count": 259
     },
     {
       "name": "ally",
@@ -129,17 +129,17 @@
     {
       "name": "general_mills",
       "ok": true,
-      "count": 367
+      "count": 362
     },
     {
       "name": "smithfield",
       "ok": true,
-      "count": 556
+      "count": 555
     },
     {
       "name": "amazon",
       "ok": true,
-      "count": 660
+      "count": 658
     },
     {
       "name": "jpmorgan_chase",
