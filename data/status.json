@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-02T09:03:15+00:00",
+  "run_time": "2026-12-03T13:30:49+00:00",
   "first_run_date": "2026-11-17",
-  "days_with_success": 15,
-  "open": 19490,
-  "new_today": 596,
-  "removed_today": 624,
+  "days_with_success": 16,
+  "open": 19465,
+  "new_today": 506,
+  "removed_today": 562,
   "sources": [
     {
       "name": "walmart",
@@ -58,8 +58,8 @@
     },
     {
       "name": "jb_hunt",
-      "ok": true,
-      "count": 405
+      "ok": false,
+      "count": 0
     },
     {
       "name": "coca_cola",
@@ -68,8 +68,8 @@
     },
     {
       "name": "acxiom",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 40
     },
     {
       "name": "arkansas_childrens",
@@ -139,12 +139,12 @@
     {
       "name": "amazon",
       "ok": true,
-      "count": 648
+      "count": 646
     },
     {
       "name": "jpmorgan_chase",
       "ok": true,
-      "count": 922
+      "count": 926
     }
   ]
 }
