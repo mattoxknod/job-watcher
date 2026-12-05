@@ -1,0 +1,202 @@
+{
+  "run_date": "2026-12-05",
+  "run_time": "2026-12-05T19:17:45+00:00",
+  "sources": [
+    {
+      "count": 2000,
+      "employer": "Walmart",
+      "error": "",
+      "name": "walmart",
+      "ok": true
+    },
+    {
+      "count": 0,
+      "employer": "Bank of America",
+      "error": "FetchError: POST https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/lateral-us/jobs failed: 429 Too Many Requests for https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/lateral-us/jobs",
+      "name": "bank_of_america",
+      "ok": false
+    },
+    {
+      "count": 0,
+      "employer": "Citi",
+      "error": "FetchError: POST https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs failed: 429 Too Many Requests for https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs",
+      "name": "citi",
+      "ok": false
+    },
+    {
+      "count": 2037,
+      "employer": "Capital One",
+      "error": "",
+      "name": "capital_one",
+      "ok": true
+    },
+    {
+      "count": 0,
+      "employer": "Truist",
+      "error": "FetchError: POST https://truist.wd1.myworkdayjobs.com/wday/cxs/truist/Careers/jobs failed: 429 Too Many Requests for https://truist.wd1.myworkdayjobs.com/wday/cxs/truist/Careers/jobs",
+      "name": "truist",
+      "ok": false
+    },
+    {
+      "count": 0,
+      "employer": "PNC Financial Services",
+      "error": "FetchError: POST https://pnc.wd5.myworkdayjobs.com/wday/cxs/pnc/External/jobs failed: 429 Too Many Requests for https://pnc.wd5.myworkdayjobs.com/wday/cxs/pnc/External/jobs",
+      "name": "pnc",
+      "ok": false
+    },
+    {
+      "count": 0,
+      "employer": "Northern Trust",
+      "error": "FetchError: POST https://ntrs.wd1.myworkdayjobs.com/wday/cxs/ntrs/northerntrust/jobs failed: 429 Too Many Requests for https://ntrs.wd1.myworkdayjobs.com/wday/cxs/ntrs/northerntrust/jobs",
+      "name": "northern_trust",
+      "ok": false
+    },
+    {
+      "count": 0,
+      "employer": "The Vanguard Group",
+      "error": "FetchError: POST https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs failed: 429 Too Many Requests for https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs",
+      "name": "vanguard",
+      "ok": false
+    },
+    {
+      "count": 142,
+      "employer": "Federal Reserve System",
+      "error": "",
+      "name": "federal_reserve",
+      "ok": true
+    },
+    {
+      "count": 0,
+      "employer": "Tyson Foods",
+      "error": "FetchError: POST https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN/jobs failed: 429 Too Many Requests for https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN/jobs",
+      "name": "tyson_foods",
+      "ok": false
+    },
+    {
+      "count": 405,
+      "employer": "J.B. Hunt Transport Services",
+      "error": "",
+      "name": "jb_hunt",
+      "ok": true
+    },
+    {
+      "count": 0,
+      "employer": "The Coca-Cola Company",
+      "error": "FetchError: POST https://coke.wd1.myworkdayjobs.com/wday/cxs/coke/coca-cola-careers/jobs failed: 429 Too Many Requests for https://coke.wd1.myworkdayjobs.com/wday/cxs/coke/coca-cola-careers/jobs",
+      "name": "coca_cola",
+      "ok": false
+    },
+    {
+      "count": 0,
+      "employer": "Acxiom",
+      "error": "FetchError: POST https://acxiomllc.wd5.myworkdayjobs.com/wday/cxs/acxiomllc/AcxiomUSA/jobs failed: 429 Too Many Requests for https://acxiomllc.wd5.myworkdayjobs.com/wday/cxs/acxiomllc/AcxiomUSA/jobs",
+      "name": "acxiom",
+      "ok": false
+    },
+    {
+      "count": 0,
+      "employer": "Arkansas Children's",
+      "error": "FetchError: POST https://archildrens.wd1.myworkdayjobs.com/wday/cxs/archildrens/external_career_site/jobs failed: 429 Too Many Requests for https://archildrens.wd1.myworkdayjobs.com/wday/cxs/archildrens/external_career_site/jobs",
+      "name": "arkansas_childrens",
+      "ok": false
+    },
+    {
+      "count": 0,
+      "employer": "University of Arkansas System",
+      "error": "FetchError: POST https://uasys.wd5.myworkdayjobs.com/wday/cxs/uasys/UASYS/jobs failed: 429 Too Many Requests for https://uasys.wd5.myworkdayjobs.com/wday/cxs/uasys/UASYS/jobs",
+      "name": "university_of_arkansas",
+      "ok": false
+    },
+    {
+      "count": 0,
+      "employer": "Simmons Bank",
+      "error": "FetchError: POST https://simmonsbank.wd5.myworkdayjobs.com/wday/cxs/simmonsbank/SimmonsCareers/jobs failed: 429 Too Many Requests for https://simmonsbank.wd5.myworkdayjobs.com/wday/cxs/simmonsbank/SimmonsCareers/jobs",
+      "name": "simmons_bank",
+      "ok": false
+    },
+    {
+      "count": 1302,
+      "employer": "Trane Technologies",
+      "error": "",
+      "name": "trane_technologies",
+      "ok": true
+    },
+    {
+      "count": 0,
+      "employer": "Kimberly-Clark",
+      "error": "FetchError: POST https://kimberlyclark.wd1.myworkdayjobs.com/wday/cxs/kimberlyclark/GLOBAL/jobs failed: 429 Too Many Requests for https://kimberlyclark.wd1.myworkdayjobs.com/wday/cxs/kimberlyclark/GLOBAL/jobs",
+      "name": "kimberly_clark",
+      "ok": false
+    },
+    {
+      "count": 195,
+      "employer": "Zekelman Industries",
+      "error": "",
+      "name": "zekelman",
+      "ok": true
+    },
+    {
+      "count": 42,
+      "employer": "Simmons Foods",
+      "error": "",
+      "name": "simmons_foods",
+      "ok": true
+    },
+    {
+      "count": 31,
+      "employer": "FedEx",
+      "error": "",
+      "name": "fedex",
+      "ok": true
+    },
+    {
+      "count": 0,
+      "employer": "State Street",
+      "error": "FetchError: POST https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs failed: 429 Too Many Requests for https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs",
+      "name": "state_street",
+      "ok": false
+    },
+    {
+      "count": 0,
+      "employer": "BlackRock",
+      "error": "FetchError: POST https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Professional/jobs failed: 429 Too Many Requests for https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Professional/jobs",
+      "name": "blackrock",
+      "ok": false
+    },
+    {
+      "count": 0,
+      "employer": "Ally Financial",
+      "error": "FetchError: POST https://ally.wd1.myworkdayjobs.com/wday/cxs/ally/Ally/jobs failed: 429 Too Many Requests for https://ally.wd1.myworkdayjobs.com/wday/cxs/ally/Ally/jobs",
+      "name": "ally",
+      "ok": false
+    },
+    {
+      "count": 0,
+      "employer": "General Mills",
+      "error": "FetchError: POST https://genmills.wd1.myworkdayjobs.com/wday/cxs/genmills/GMI_External_Careers/jobs failed: 429 Too Many Requests for https://genmills.wd1.myworkdayjobs.com/wday/cxs/genmills/GMI_External_Careers/jobs",
+      "name": "general_mills",
+      "ok": false
+    },
+    {
+      "count": 0,
+      "employer": "Smithfield Foods",
+      "error": "FetchError: POST https://smithfieldfoods.wd1.myworkdayjobs.com/wday/cxs/smithfieldfoods/Careers/jobs failed: 429 Too Many Requests for https://smithfieldfoods.wd1.myworkdayjobs.com/wday/cxs/smithfieldfoods/Careers/jobs",
+      "name": "smithfield",
+      "ok": false
+    },
+    {
+      "count": 648,
+      "employer": "Amazon",
+      "error": "",
+      "name": "amazon",
+      "ok": true
+    },
+    {
+      "count": 914,
+      "employer": "JPMorgan Chase",
+      "error": "",
+      "name": "jpmorgan_chase",
+      "ok": true
+    }
+  ]
+}
