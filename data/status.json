@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-06T19:17:39+00:00",
+  "run_time": "2026-12-08T00:32:51+00:00",
   "first_run_date": "2026-11-17",
-  "days_with_success": 19,
-  "open": 19604,
-  "new_today": 131,
-  "removed_today": 143,
+  "days_with_success": 20,
+  "open": 19576,
+  "new_today": 584,
+  "removed_today": 657,
   "sources": [
     {
       "name": "walmart",
@@ -48,8 +48,8 @@
     },
     {
       "name": "federal_reserve",
-      "ok": true,
-      "count": 142
+      "ok": false,
+      "count": 0
     },
     {
       "name": "tyson_foods",
@@ -68,8 +68,8 @@
     },
     {
       "name": "acxiom",
-      "ok": true,
-      "count": 39
+      "ok": false,
+      "count": 0
     },
     {
       "name": "arkansas_childrens",
@@ -99,7 +99,7 @@
     {
       "name": "zekelman",
       "ok": true,
-      "count": 195
+      "count": 194
     },
     {
       "name": "simmons_foods",
@@ -108,8 +108,8 @@
     },
     {
       "name": "fedex",
-      "ok": true,
-      "count": 31
+      "ok": false,
+      "count": 0
     },
     {
       "name": "state_street",
@@ -123,8 +123,8 @@
     },
     {
       "name": "ally",
-      "ok": true,
-      "count": 71
+      "ok": false,
+      "count": 0
     },
     {
       "name": "general_mills",
@@ -139,12 +139,12 @@
     {
       "name": "amazon",
       "ok": true,
-      "count": 644
+      "count": 650
     },
     {
       "name": "jpmorgan_chase",
       "ok": true,
-      "count": 914
+      "count": 913
     }
   ]
 }
