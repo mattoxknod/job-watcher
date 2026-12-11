@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-10T01:32:03+00:00",
+  "run_time": "2026-12-11T04:26:56+00:00",
   "first_run_date": "2026-11-17",
-  "days_with_success": 21,
-  "open": 19629,
-  "new_today": 850,
-  "removed_today": 953,
+  "days_with_success": 22,
+  "open": 19610,
+  "new_today": 507,
+  "removed_today": 566,
   "sources": [
     {
       "name": "walmart",
@@ -24,7 +24,7 @@
     {
       "name": "capital_one",
       "ok": true,
-      "count": 2088
+      "count": 2079
     },
     {
       "name": "truist",
@@ -58,8 +58,8 @@
     },
     {
       "name": "jb_hunt",
-      "ok": true,
-      "count": 406
+      "ok": false,
+      "count": 0
     },
     {
       "name": "coca_cola",
@@ -68,8 +68,8 @@
     },
     {
       "name": "acxiom",
-      "ok": true,
-      "count": 47
+      "ok": false,
+      "count": 0
     },
     {
       "name": "arkansas_childrens",
@@ -89,7 +89,7 @@
     {
       "name": "trane_technologies",
       "ok": true,
-      "count": 1285
+      "count": 1280
     },
     {
       "name": "kimberly_clark",
@@ -99,12 +99,12 @@
     {
       "name": "zekelman",
       "ok": true,
-      "count": 197
+      "count": 206
     },
     {
       "name": "simmons_foods",
       "ok": true,
-      "count": 41
+      "count": 40
     },
     {
       "name": "fedex",
@@ -139,12 +139,12 @@
     {
       "name": "amazon",
       "ok": true,
-      "count": 665
+      "count": 663
     },
     {
       "name": "jpmorgan_chase",
       "ok": true,
-      "count": 898
+      "count": 894
     }
   ]
 }
