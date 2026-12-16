@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-16",
-  "run_time": "2026-12-16T05:03:10+00:00",
+  "run_time": "2026-12-16T20:18:54+00:00",
   "sources": [
     {
       "count": 2000,
@@ -24,7 +24,7 @@
       "ok": false
     },
     {
-      "count": 2070,
+      "count": 2078,
       "employer": "Capital One",
       "error": "",
       "name": "capital_one",
@@ -52,18 +52,18 @@
       "ok": false
     },
     {
-      "count": 0,
+      "count": 333,
       "employer": "The Vanguard Group",
-      "error": "FetchError: POST https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs failed: 429 Too Many Requests for https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs",
+      "error": "",
       "name": "vanguard",
-      "ok": false
+      "ok": true
     },
     {
-      "count": 0,
+      "count": 130,
       "employer": "Federal Reserve System",
-      "error": "FetchError: POST https://rb.wd5.myworkdayjobs.com/wday/cxs/rb/FRS/jobs failed: 429 Too Many Requests for https://rb.wd5.myworkdayjobs.com/wday/cxs/rb/FRS/jobs",
+      "error": "",
       "name": "federal_reserve",
-      "ok": false
+      "ok": true
     },
     {
       "count": 0,
@@ -73,18 +73,18 @@
       "ok": false
     },
     {
-      "count": 378,
+      "count": 372,
       "employer": "J.B. Hunt Transport Services",
       "error": "",
       "name": "jb_hunt",
       "ok": true
     },
     {
-      "count": 0,
+      "count": 186,
       "employer": "The Coca-Cola Company",
-      "error": "FetchError: POST https://coke.wd1.myworkdayjobs.com/wday/cxs/coke/coca-cola-careers/jobs failed: 429 Too Many Requests for https://coke.wd1.myworkdayjobs.com/wday/cxs/coke/coca-cola-careers/jobs",
+      "error": "",
       "name": "coca_cola",
-      "ok": false
+      "ok": true
     },
     {
       "count": 46,
@@ -94,11 +94,11 @@
       "ok": true
     },
     {
-      "count": 0,
+      "count": 219,
       "employer": "Arkansas Children's",
-      "error": "FetchError: POST https://archildrens.wd1.myworkdayjobs.com/wday/cxs/archildrens/external_career_site/jobs failed: 429 Too Many Requests for https://archildrens.wd1.myworkdayjobs.com/wday/cxs/archildrens/external_career_site/jobs",
+      "error": "",
       "name": "arkansas_childrens",
-      "ok": false
+      "ok": true
     },
     {
       "count": 0,
@@ -108,14 +108,14 @@
       "ok": false
     },
     {
-      "count": 0,
+      "count": 141,
       "employer": "Simmons Bank",
-      "error": "FetchError: POST https://simmonsbank.wd5.myworkdayjobs.com/wday/cxs/simmonsbank/SimmonsCareers/jobs failed: 429 Too Many Requests for https://simmonsbank.wd5.myworkdayjobs.com/wday/cxs/simmonsbank/SimmonsCareers/jobs",
+      "error": "",
       "name": "simmons_bank",
-      "ok": false
+      "ok": true
     },
     {
-      "count": 1235,
+      "count": 1231,
       "employer": "Trane Technologies",
       "error": "",
       "name": "trane_technologies",
@@ -129,7 +129,7 @@
       "ok": false
     },
     {
-      "count": 209,
+      "count": 207,
       "employer": "Zekelman Industries",
       "error": "",
       "name": "zekelman",
@@ -157,11 +157,11 @@
       "ok": false
     },
     {
-      "count": 0,
+      "count": 257,
       "employer": "BlackRock",
-      "error": "FetchError: POST https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Professional/jobs failed: 429 Too Many Requests for https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Professional/jobs",
+      "error": "",
       "name": "blackrock",
-      "ok": false
+      "ok": true
     },
     {
       "count": 0,
@@ -178,25 +178,25 @@
       "ok": false
     },
     {
-      "count": 0,
+      "count": 527,
       "employer": "Smithfield Foods",
-      "error": "FetchError: POST https://smithfieldfoods.wd1.myworkdayjobs.com/wday/cxs/smithfieldfoods/Careers/jobs failed: 429 Too Many Requests for https://smithfieldfoods.wd1.myworkdayjobs.com/wday/cxs/smithfieldfoods/Careers/jobs",
+      "error": "",
       "name": "smithfield",
-      "ok": false
+      "ok": true
     },
     {
-      "count": 663,
+      "count": 664,
       "employer": "Amazon",
       "error": "",
       "name": "amazon",
       "ok": true
     },
     {
-      "count": 867,
+      "count": 0,
       "employer": "JPMorgan Chase",
-      "error": "",
+      "error": "FetchError: GET https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions failed: Expecting value: line 1 column 1 (char 0)",
       "name": "jpmorgan_chase",
-      "ok": true
+      "ok": false
     }
   ]
 }
