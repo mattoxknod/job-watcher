@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-15T08:42:10+00:00",
+  "run_time": "2026-12-16T05:03:10+00:00",
   "first_run_date": "2026-11-17",
-  "days_with_success": 26,
-  "open": 19722,
-  "new_today": 1073,
-  "removed_today": 1302,
+  "days_with_success": 27,
+  "open": 19701,
+  "new_today": 502,
+  "removed_today": 565,
   "sources": [
     {
       "name": "walmart",
@@ -13,23 +13,23 @@
     },
     {
       "name": "bank_of_america",
-      "ok": true,
-      "count": 1925
+      "ok": false,
+      "count": 0
     },
     {
       "name": "citi",
-      "ok": true,
-      "count": 2000
+      "ok": false,
+      "count": 0
     },
     {
       "name": "capital_one",
       "ok": true,
-      "count": 2087
+      "count": 2070
     },
     {
       "name": "truist",
-      "ok": true,
-      "count": 1149
+      "ok": false,
+      "count": 0
     },
     {
       "name": "pnc",
@@ -38,8 +38,8 @@
     },
     {
       "name": "northern_trust",
-      "ok": true,
-      "count": 610
+      "ok": false,
+      "count": 0
     },
     {
       "name": "vanguard",
@@ -48,18 +48,18 @@
     },
     {
       "name": "federal_reserve",
-      "ok": true,
-      "count": 127
+      "ok": false,
+      "count": 0
     },
     {
       "name": "tyson_foods",
-      "ok": true,
-      "count": 687
+      "ok": false,
+      "count": 0
     },
     {
       "name": "jb_hunt",
       "ok": true,
-      "count": 375
+      "count": 378
     },
     {
       "name": "coca_cola",
@@ -69,17 +69,17 @@
     {
       "name": "acxiom",
       "ok": true,
-      "count": 47
+      "count": 46
     },
     {
       "name": "arkansas_childrens",
-      "ok": true,
-      "count": 219
+      "ok": false,
+      "count": 0
     },
     {
       "name": "university_of_arkansas",
-      "ok": true,
-      "count": 762
+      "ok": false,
+      "count": 0
     },
     {
       "name": "simmons_bank",
@@ -89,17 +89,17 @@
     {
       "name": "trane_technologies",
       "ok": true,
-      "count": 1239
+      "count": 1235
     },
     {
       "name": "kimberly_clark",
-      "ok": true,
-      "count": 138
+      "ok": false,
+      "count": 0
     },
     {
       "name": "zekelman",
       "ok": true,
-      "count": 211
+      "count": 209
     },
     {
       "name": "simmons_foods",
@@ -108,13 +108,13 @@
     },
     {
       "name": "fedex",
-      "ok": true,
-      "count": 49
+      "ok": false,
+      "count": 0
     },
     {
       "name": "state_street",
-      "ok": true,
-      "count": 881
+      "ok": false,
+      "count": 0
     },
     {
       "name": "blackrock",
@@ -123,13 +123,13 @@
     },
     {
       "name": "ally",
-      "ok": true,
-      "count": 69
+      "ok": false,
+      "count": 0
     },
     {
       "name": "general_mills",
-      "ok": true,
-      "count": 349
+      "ok": false,
+      "count": 0
     },
     {
       "name": "smithfield",
@@ -139,12 +139,12 @@
     {
       "name": "amazon",
       "ok": true,
-      "count": 658
+      "count": 663
     },
     {
       "name": "jpmorgan_chase",
       "ok": true,
-      "count": 882
+      "count": 867
     }
   ]
 }
