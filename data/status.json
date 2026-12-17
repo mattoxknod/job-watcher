@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-16T20:18:54+00:00",
+  "run_time": "2026-12-17T17:13:50+00:00",
   "first_run_date": "2026-11-17",
-  "days_with_success": 27,
-  "open": 19623,
-  "new_today": 856,
-  "removed_today": 1037,
+  "days_with_success": 28,
+  "open": 19064,
+  "new_today": 782,
+  "removed_today": 1671,
   "sources": [
     {
       "name": "walmart",
@@ -24,7 +24,7 @@
     {
       "name": "capital_one",
       "ok": true,
-      "count": 2078
+      "count": 2073
     },
     {
       "name": "truist",
@@ -43,13 +43,13 @@
     },
     {
       "name": "vanguard",
-      "ok": true,
-      "count": 333
+      "ok": false,
+      "count": 0
     },
     {
       "name": "federal_reserve",
-      "ok": true,
-      "count": 130
+      "ok": false,
+      "count": 0
     },
     {
       "name": "tyson_foods",
@@ -59,22 +59,22 @@
     {
       "name": "jb_hunt",
       "ok": true,
-      "count": 372
+      "count": 373
     },
     {
       "name": "coca_cola",
-      "ok": true,
-      "count": 186
+      "ok": false,
+      "count": 0
     },
     {
       "name": "acxiom",
-      "ok": true,
-      "count": 46
+      "ok": false,
+      "count": 0
     },
     {
       "name": "arkansas_childrens",
-      "ok": true,
-      "count": 219
+      "ok": false,
+      "count": 0
     },
     {
       "name": "university_of_arkansas",
@@ -83,13 +83,13 @@
     },
     {
       "name": "simmons_bank",
-      "ok": true,
-      "count": 141
+      "ok": false,
+      "count": 0
     },
     {
       "name": "trane_technologies",
       "ok": true,
-      "count": 1231
+      "count": 1228
     },
     {
       "name": "kimberly_clark",
@@ -99,7 +99,7 @@
     {
       "name": "zekelman",
       "ok": true,
-      "count": 207
+      "count": 205
     },
     {
       "name": "simmons_foods",
@@ -118,8 +118,8 @@
     },
     {
       "name": "blackrock",
-      "ok": true,
-      "count": 257
+      "ok": false,
+      "count": 0
     },
     {
       "name": "ally",
@@ -133,13 +133,13 @@
     },
     {
       "name": "smithfield",
-      "ok": true,
-      "count": 527
+      "ok": false,
+      "count": 0
     },
     {
       "name": "amazon",
       "ok": true,
-      "count": 664
+      "count": 662
     },
     {
       "name": "jpmorgan_chase",
