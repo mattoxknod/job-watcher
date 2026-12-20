@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-19T15:55:09+00:00",
+  "run_time": "2026-12-20T16:10:47+00:00",
   "first_run_date": "2026-11-17",
-  "days_with_success": 30,
-  "open": 19667,
-  "new_today": 1376,
-  "removed_today": 993,
+  "days_with_success": 31,
+  "open": 19643,
+  "new_today": 154,
+  "removed_today": 227,
   "sources": [
     {
       "name": "walmart",
@@ -43,8 +43,8 @@
     },
     {
       "name": "vanguard",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 328
     },
     {
       "name": "federal_reserve",
@@ -83,13 +83,13 @@
     },
     {
       "name": "simmons_bank",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 147
     },
     {
       "name": "trane_technologies",
       "ok": true,
-      "count": 1224
+      "count": 1228
     },
     {
       "name": "kimberly_clark",
@@ -108,8 +108,8 @@
     },
     {
       "name": "fedex",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 51
     },
     {
       "name": "state_street",
@@ -144,7 +144,7 @@
     {
       "name": "jpmorgan_chase",
       "ok": true,
-      "count": 886
+      "count": 877
     }
   ]
 }
