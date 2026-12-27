@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-26T16:52:23+00:00",
+  "run_time": "2026-12-27T17:24:09+00:00",
   "first_run_date": "2026-11-17",
-  "days_with_success": 37,
-  "open": 19543,
-  "new_today": 41,
-  "removed_today": 48,
+  "days_with_success": 38,
+  "open": 19529,
+  "new_today": 139,
+  "removed_today": 165,
   "sources": [
     {
       "name": "walmart",
@@ -48,8 +48,8 @@
     },
     {
       "name": "federal_reserve",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 139
     },
     {
       "name": "tyson_foods",
@@ -68,8 +68,8 @@
     },
     {
       "name": "acxiom",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 38
     },
     {
       "name": "arkansas_childrens",
@@ -83,28 +83,28 @@
     },
     {
       "name": "simmons_bank",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 156
     },
     {
       "name": "trane_technologies",
       "ok": true,
-      "count": 1218
+      "count": 1217
     },
     {
       "name": "kimberly_clark",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 132
     },
     {
       "name": "zekelman",
       "ok": true,
-      "count": 206
+      "count": 205
     },
     {
       "name": "simmons_foods",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 39
     },
     {
       "name": "fedex",
@@ -133,8 +133,8 @@
     },
     {
       "name": "smithfield",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 520
     },
     {
       "name": "amazon",
