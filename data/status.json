@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-27T17:24:09+00:00",
+  "run_time": "2026-12-28T21:31:51+00:00",
   "first_run_date": "2026-11-17",
-  "days_with_success": 38,
-  "open": 19529,
-  "new_today": 139,
-  "removed_today": 165,
+  "days_with_success": 39,
+  "open": 19459,
+  "new_today": 441,
+  "removed_today": 545,
   "sources": [
     {
       "name": "walmart",
@@ -24,7 +24,7 @@
     {
       "name": "capital_one",
       "ok": true,
-      "count": 1974
+      "count": 1958
     },
     {
       "name": "truist",
@@ -48,8 +48,8 @@
     },
     {
       "name": "federal_reserve",
-      "ok": true,
-      "count": 139
+      "ok": false,
+      "count": 0
     },
     {
       "name": "tyson_foods",
@@ -59,7 +59,7 @@
     {
       "name": "jb_hunt",
       "ok": true,
-      "count": 370
+      "count": 368
     },
     {
       "name": "coca_cola",
@@ -83,23 +83,23 @@
     },
     {
       "name": "simmons_bank",
-      "ok": true,
-      "count": 156
+      "ok": false,
+      "count": 0
     },
     {
       "name": "trane_technologies",
       "ok": true,
-      "count": 1217
+      "count": 1206
     },
     {
       "name": "kimberly_clark",
-      "ok": true,
-      "count": 132
+      "ok": false,
+      "count": 0
     },
     {
       "name": "zekelman",
       "ok": true,
-      "count": 205
+      "count": 206
     },
     {
       "name": "simmons_foods",
@@ -108,8 +108,8 @@
     },
     {
       "name": "fedex",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 55
     },
     {
       "name": "state_street",
@@ -123,8 +123,8 @@
     },
     {
       "name": "ally",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 63
     },
     {
       "name": "general_mills",
@@ -133,18 +133,18 @@
     },
     {
       "name": "smithfield",
-      "ok": true,
-      "count": 520
+      "ok": false,
+      "count": 0
     },
     {
       "name": "amazon",
       "ok": true,
-      "count": 639
+      "count": 635
     },
     {
       "name": "jpmorgan_chase",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 850
     }
   ]
 }
